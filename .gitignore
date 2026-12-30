@@ -1,0 +1,6 @@
+# Renders and sprites: the scripts make them again
+out/
+# Replies and posts, not part of the project
+drafts/
+__pycache__/
+*.blend1

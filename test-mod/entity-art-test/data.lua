@@ -86,3 +86,17 @@ for _, name in ipairs({ "mixing-vat", "hot-furnace" }) do
     },
   })
 end
+
+-- For tests/scenes/photo.lua only: a vat without the game's pipe caps, and our own soil, so that
+-- pictures taken in the game hold none of its art.
+local photo = table.deepcopy(data.raw["assembling-machine"]["entity-art-mixing-vat"])
+photo.name = "entity-art-mixing-vat-photo"
+photo.localised_name = { "entity-name.entity-art-mixing-vat" }
+photo.hidden = true
+photo.minable = nil
+photo.energy_source = { type = "void" }
+for _, box in ipairs(photo.fluid_boxes) do box.pipe_covers = nil end
+data:extend({
+  photo,
+  { type = "sprite", name = "entity-art-soil", filename = graphics .. "photo-soil.png", width = 1024, height = 704, scale = 0.5 },
+})

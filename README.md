@@ -10,6 +10,10 @@ All of it is made by the scripts in this repo. There is no hand modelling, no do
 
 **Tested in Factorio 2.1:** the vat and the furnace work as real machines. The vat takes water and gives oil through pipes, facing all four ways, and inserters load and empty both. Beside the game's own machines the sizes match, and the pipes join without a gap. What we haven't tried: buildings that aren't 3×3, and use in a real mod.
 
+![Our machines in Factorio by day: the vat facing four ways, a cold furnace and a burning one](docs/pictures/11-in-game-day.png)
+
+This picture was taken in the game. The soil is ours too, so that nothing in it is Wube's art.
+
 ## Try it
 
 You need Windows, [Blender](https://www.blender.org/download/) 5.3 and [Python 3](https://www.python.org/downloads/). We used Blender 5.3.1 and Python 3.13. You don't need a graphics card, or Factorio.
@@ -125,7 +129,9 @@ A hot machine is a normal cold picture with separate layers of light on top: glo
 
 ![The furnace cold, warming up, hot, and at night](docs/pictures/8-hot-furnace.png)
 
-The night picture is our own impression, not how the game draws it.
+The night picture above is our own impression. This is how the game draws it, with only the bottom right furnace burning:
+
+![The same machines in Factorio at night, with one furnace glowing](docs/pictures/12-in-game-night.png)
 
 **One trap in the game:** a machine that burns fuel gets a white light of its own, which shows its whole body at night. The game's furnaces switch it off, with `light_flicker = { color = { 0, 0, 0 } }` in the `energy_source`. Our test mod does the same.
 

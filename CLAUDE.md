@@ -35,7 +35,7 @@ Keep `docs/status.md` up to date: change it when something is decided, tried or 
 
 ## Game art
 
-Wube owns the game's pictures. Look at them in the install, and measure them, but never put them, or anything cut from them, in our models, our sprites or a mod. Comparison pictures that show game art go in `C:\My\factorio\game-reference`, never in this folder.
+Wube owns the game's pictures. Look at them in the install, and measure them, but never put them, or anything cut from them, in our models, our sprites or a mod. For pictures of our machines in the game, use the photo scene (`python tools/modkit.py look photo` in `test-mod`): it shows only our own art, soil included. Comparison pictures that show game art go in `C:\My\factorio\game-reference`, never in this folder.
 
 ## Where things are
 

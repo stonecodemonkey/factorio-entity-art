@@ -378,3 +378,11 @@ A new check makes sure the light stays off: 19 of 19 hidden checks pass.
 **Learned:** measure where a fault comes from before changing the art. And test at night: by day this can't be seen.
 
 **Still different:** the game's furnaces throw a brighter patch of light on the ground in front than ours does.
+
+## 2026-12-30: Pictures from the game, without the game's art
+
+**Why:** the user wanted the guide to show our machines in the game, with none of Wube's art in the picture.
+
+**Did:** made a second scene, `test-mod/tests/scenes/photo.lua`. More of a normal picture belongs to the game than we expected: the ground, the caps on open pipes, clouds, power poles and the player. So the scene has its own soil, made from noise by `update_test_mod.py`, and a copy of the vat without caps that needs no power. The scene stops with an error if anything but our six machines is there.
+
+Pictures: [day](pictures/11-in-game-day.png) and [night](pictures/12-in-game-night.png).

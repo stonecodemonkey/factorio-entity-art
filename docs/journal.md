@@ -327,7 +327,7 @@ python scripts\make_sheets.py --building hot-furnace --finish --dirt
 
 ## 2026-12-30: The guide
 
-**Why:** the user wanted a repo that a reply can link to, with pictures.
+**Why:** the user wanted a repo that other people can read and link to, with pictures.
 
 **Did:** made this folder a git repo, and wrote the guide as its front page, [README.md](../README.md). Renders stay out of the repo, because the scripts make them again.
 

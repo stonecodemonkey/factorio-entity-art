@@ -17,7 +17,7 @@ Options for our scripts, from `blender --help`: `--background --factory-startup 
 - **Second building: a round mixing vat**, `scripts/mixing_vat.py`, with a stirrer and two pipes. Shared parts are now in `scripts/kit.py`. Results are in `out/mixing-vat-finished`, and all 32 measurements pass. The user asked for smoother copper and better connected corners, then for welds and a patch plate; all are done, and the user likes the welds (`docs/pictures/9-vat-welds.png`). The test building's pictures still have the older copper.
 - **Hot test piece: a furnace**, `scripts/hot_furnace.py`, with glow, fire and ground light as separate layers. Results are in `out/hot-furnace-finished`: `preview.png` and `preview-fire.gif`. It works in the game, and is as dark as the game's own furnaces at night. Its light on the ground is weaker than theirs.
 - **The test mod** is in `test-mod`. In that folder, `python tools/modkit.py test` runs the hidden checks (20 pass), and `look factory` opens Factorio on the scene; `look photo` takes pictures for the guide, with none of the game's art in view (the user's wish, 2026-12-30). `tools` is a copy of the user's mod kit and isn't in git. The game's pictures are in `C:\My\factorio\game-reference\in-game-1` and `in-game-2`.
-- **The guide for other modders is [README.md](../README.md)**, with pictures in `docs/pictures`. The reply to the person who asked is `drafts/reply.md`, which isn't in git. The repo is public: https://github.com/stonecodemonkey/factorio-entity-art
+- **The guide for other modders is [README.md](../README.md)**, with pictures in `docs/pictures`. The repo is public: https://github.com/stonecodemonkey/factorio-entity-art
 - The rules for building pictures are written down: [sprite-rules.md](sprite-rules.md).
 - Skills and MCP servers for Blender were looked at: [blender-tools.md](blender-tools.md).
 
@@ -37,7 +37,7 @@ Options for our scripts, from `blender --help`: `--background --factory-startup 
 1. Possible small improvements: a brighter patch of light in front of the furnace, and the test building's older copper.
 2. Have someone else follow the guide, and fix what stops them.
 
-**So a new session begins by asking whether the reply is sent and what came back, then (2).**
+**So a new session begins by asking whether anyone has tried the guide, then (2).**
 
 ## How to tell the test building is right
 

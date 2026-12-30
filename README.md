@@ -8,7 +8,7 @@
 
 All of it is made by the scripts in this repo. There is no hand modelling, no downloaded textures or models, and none of the game's own art.
 
-**Not proven yet:** the sprites haven't been loaded in the game. Sizes, pipe positions, shadows and loops are measured against the game's rules, but nobody has seen these buildings standing in a factory. All three are 3×3.
+**Tested in Factorio 2.1:** the vat and the furnace work as real machines. The vat takes water and gives oil through pipes, facing all four ways, and inserters load and empty both. Beside the game's own machines the sizes match, and the pipes join without a gap. What we haven't tried: buildings that aren't 3×3, and use in a real mod.
 
 ## Try it
 
@@ -56,6 +56,18 @@ You need Windows, [Blender](https://www.blender.org/download/) 5.3 and [Python 3
    It should end with `RESULT all checks passed`. Look in `out\mixing-vat-finished`: `preview.png` shows all four directions, and the sprites and `mixing-vat.lua` are beside it.
 
 For the furnace, use `hot_furnace.py` and `--building hot-furnace`.
+
+## See it in the game
+
+The folder `test-mod/entity-art-test` is a small mod with both machines, for Factorio 2.1. It's for looking at the art, not for a save you care about.
+
+1. Close Factorio.
+2. Press **Windows + R**, enter `%APPDATA%\Factorio\mods`, and copy the `entity-art-test` folder into the folder that opens.
+3. Start Factorio, and start a new game.
+4. Craft a **Mixing vat (art test)** or a **Hot furnace (art test)** by hand, from 10 iron plates each.
+5. The vat needs power, water and coal. The furnace needs ore and coal, like a stone furnace.
+
+To test your own changes, run `make_sheets.py` for both buildings and then `python scripts\update_test_mod.py`, and copy the folder again. To remove the mod, delete its folder.
 
 ## The five things that matter most
 
@@ -114,6 +126,8 @@ A hot machine is a normal cold picture with separate layers of light on top: glo
 ![The furnace cold, warming up, hot, and at night](docs/pictures/8-hot-furnace.png)
 
 The night picture is our own impression, not how the game draws it.
+
+**One trap in the game:** a machine that burns fuel gets a white light of its own, which shows its whole body at night. The game's furnaces switch it off, with `light_flicker = { color = { 0, 0, 0 } }` in the `energy_source`. Our test mod does the same.
 
 ## Make your own
 

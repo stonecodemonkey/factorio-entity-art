@@ -4,7 +4,7 @@ Last updated 2026-12-30.
 
 ## Where we are
 
-Blender 5.3.1 is installed (2026-12-30, winget, signed by the Blender Foundation): `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe`. Three skills exist, and three 3×3 buildings are modelled and rendered: a test building with a fan, a round mixing vat and a hot furnace. Nothing has been tested in the game.
+Blender 5.3.1 is installed (2026-12-30, winget, signed by the Blender Foundation): `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe`. Three skills exist, and three 3×3 buildings are modelled and rendered: a test building with a fan, a round mixing vat and a hot furnace. The vat and the furnace work in the game.
 
 Options for our scripts, from `blender --help`: `--background --factory-startup --disable-autoexec --offline-mode --python-exit-code 1 --python <script>`. Keep `--python` last: Blender handles its options in order.
 
@@ -15,7 +15,8 @@ Options for our scripts, from `blender --help`: `--background --factory-startup 
 - The test building has three looks: `--look clean`, `worn` and `detailed` (panels, bolts, vent, hoses, small tank). Materials are in `scripts/worn_materials.py`: weathered paint and bare metal, made only from Blender's own nodes. See `out/test-building-detailed/before-after.png`. `make_sheets.py detailed --finish` adds the finishing step (`scripts/finish.py`), into `out/test-building-detailed-finished`.
 - The newest look is `--look outline`: the detailed one on an uneven deck with feet. `make_sheets.py outline --finish --dirt` adds the speckled dirt edge. Results are in `out/test-building-outline-finished`. The user saw it and moved on to the third skill, without comments on it.
 - **Second building: a round mixing vat**, `scripts/mixing_vat.py`, with a stirrer and two pipes. Shared parts are now in `scripts/kit.py`. Results are in `out/mixing-vat-finished`, and all 32 measurements pass. The user asked for smoother copper and better connected corners, then for welds and a patch plate; all are done, and the user likes the welds (`docs/pictures/9-vat-welds.png`). The test building's pictures still have the older copper.
-- **Hot test piece: a furnace**, `scripts/hot_furnace.py`, with glow, fire and ground light as separate layers. Results are in `out/hot-furnace-finished`: `preview.png` and `preview-fire.gif`. Its Lua hasn't been loaded by the game.
+- **Hot test piece: a furnace**, `scripts/hot_furnace.py`, with glow, fire and ground light as separate layers. Results are in `out/hot-furnace-finished`: `preview.png` and `preview-fire.gif`. It works in the game, and is as dark as the game's own furnaces at night. Its light on the ground is weaker than theirs.
+- **The test mod** is in `test-mod`. In that folder, `python tools/modkit.py test` runs the hidden checks (19 pass), and `look factory` opens Factorio on the scene. `tools` is a copy of the user's mod kit and isn't in git. The game's pictures are in `C:\My\factorio\game-reference\in-game-1` and `in-game-2`.
 - **The guide for other modders is [README.md](../README.md)**, with pictures in `docs/pictures`. The reply to the person who asked is `drafts/reply.md`, which isn't in git. The repo is public: https://github.com/stonecodemonkey/factorio-entity-art
 - The rules for building pictures are written down: [sprite-rules.md](sprite-rules.md).
 - Skills and MCP servers for Blender were looked at: [blender-tools.md](blender-tools.md).
@@ -24,7 +25,7 @@ Options for our scripts, from `blender --help`: `--background --factory-startup 
 
 - The goal is to learn and then share (2026-12-30). The user was asked about the art process for Factorio modding, is new to it, and wants to help others. Once the basics work, we must be able to explain how we did it so that other people can reproduce it.
 - Keep a journal, then read the repos, then write the two skills (2026-12-30). All three are done.
-- No in-game tests yet (2026-12-30). The test building looks too clean beside the game's worn machines, and the user asked where worn materials fit in.
+- In-game test, with pipes and inserters (2026-12-30). The user asked for it after the guide was published. Earlier, the test building looked too clean beside the game's worn machines, and the user asked where worn materials fit in.
 - The look (the user, 2026-12-30): every surface is either bare weathered metal or weathered paint. Nothing is glossy, apart from slightly bright spots where the sun reflects.
 - The detailed look (the user, 2026-12-30): the wear is close, nothing looks out of place, teal is fine for now. The finished version isn't judged yet.
 - Order (2026-12-30): the second, round building first. When the user is happy with the mechanical modelling, hot entities (heating towers, heat pipes, furnaces). The guide comes after.
@@ -33,10 +34,10 @@ Options for our scripts, from `blender --help`: `--background --factory-startup 
 
 ## Proposed, waiting for the user's yes
 
-1. Later, when the user says so: see the test building in the game through a small test mod, beside an assembling machine and joined to a pipe.
+1. Possible small improvements: a brighter patch of light in front of the furnace, and the test building's older copper.
 2. Have someone else follow the guide, and fix what stops them.
 
-**So a new session begins by asking whether the reply is sent, then (2). No in-game test unless the user brings it up.**
+**So a new session begins by asking whether the reply is sent and what came back, then (2).**
 
 ## How to tell the test building is right
 

@@ -1,0 +1,10 @@
+{
+  "name": "entity-art-test",
+  "version": "0.1.0",
+  "title": "Entity art test",
+  "author": "stonecodemonkey",
+  "homepage": "https://github.com/stonecodemonkey/factorio-entity-art",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1"],
+  "description": "Two test machines with art made by Blender scripts: a mixing vat and a furnace. For testing the art, not for playing."
+}

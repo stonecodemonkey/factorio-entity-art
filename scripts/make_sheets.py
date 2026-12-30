@@ -275,7 +275,7 @@ if layout.get("fire_frames"):
 lua_lines += [
     "  },"]
 if hot_lua:
-    lua_lines += ["  -- Shown while the machine works.", "  working_visualisations = {", *hot_lua, "  },"]
+    lua_lines += ["  -- Shown while the machine works. If it burns fuel, also set light_flicker = { color = { 0, 0, 0 } } in its energy_source, or the game lights its whole body at night.", "  working_visualisations = {", *hot_lua, "  },"]
 if layout["pipes"]:
     lua_lines += ["  -- The connections in the art. Add the rest of the fluid boxes for the real entity.",
                   "  pipe_connections = {"]

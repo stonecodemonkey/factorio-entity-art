@@ -60,6 +60,7 @@ entity-art/
   .claude/skills/  our Blender skills: blender-basics, factorio-sprites, mechanical-modelling
   scripts/         kit.py (shared parts), worn_materials.py, test_building.py, mixing_vat.py, hot_furnace.py (Blender), make_sheets.py and finish.py (plain Python)
   models/          .blend files our scripts make (not made yet)
+  test-mod/        a mod that puts the vat and the furnace in the game
   drafts/          replies and posts (not in git)
   out/             renders and sprite sheets (not in git)
 ```

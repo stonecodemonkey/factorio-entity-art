@@ -330,3 +330,51 @@ python scripts\make_sheets.py --building hot-furnace --finish --dirt
 **Why:** the user wanted a repo that a reply can link to, with pictures.
 
 **Did:** made this folder a git repo, and wrote the guide as its front page, [README.md](../README.md). Renders stay out of the repo, because the scripts make them again.
+
+## 2026-12-30: In the game at last
+
+**Why:** the guide admitted that nothing had been in the game. The user asked for a real test, with pipes and inserters.
+
+**Did:** made a small mod, `test-mod/entity-art-test`, that turns the vat and the furnace into working machines. It uses the Lua from `make_sheets.py` unchanged. First a hidden game ran the checks, then the visible game opened on a scene with our machines at work beside the game's own.
+
+After rendering both buildings as before, copy the art into the mod:
+
+```powershell
+python scripts\update_test_mod.py
+```
+
+**Results:** 17 of 17 hidden checks pass, counting runs with Space Age and with the base game alone.
+
+| Checked | Result |
+|---|---|
+| The game loads our Lua and sprites | Yes, at the first try |
+| The vat, facing all four ways: water in and oil out through pipes, coal in and stone out by inserters | Works |
+| Turning the vat moves its pipe ends, and a pipe beside them stays dry | Yes |
+| The furnace: ore from a belt, coal from a chest, plates taken out | Works |
+| Both can be placed by hand, block 3x3 tiles, and can be picked up | Yes |
+
+In the game's own pictures the sizes match, and the pipes join without a gap in all four directions.
+
+**Went wrong:**
+
+- **At night the furnace lights up its whole body,** as if it stood in daylight. The game's furnaces light only the fire and a patch of ground. The next entry has the cause.
+- The first test layout left some inserters without power, so five checks failed. The layout was wrong, not the machines.
+
+## 2026-12-30: The furnace's light at night
+
+**Went wrong first:** we blamed our own light pictures. They turned out to be black over the furnace's roof, so the light had to come from somewhere else.
+
+**Cause:** the game gives every machine that burns fuel a white light of its own. Its own furnaces switch that off, and our test mod didn't. It's one line in the mod: `light_flicker = { color = { 0, 0, 0 } }`. The art didn't change.
+
+**Results** (how much of its daylight brightness a machine keeps at night, from the game's own pictures):
+
+| | Before | After |
+|---|---|---|
+| Our furnace's roof | 77% | 30% |
+| The game's electric and steel furnaces | 30% | 30% |
+
+A new check makes sure the light stays off: 19 of 19 hidden checks pass.
+
+**Learned:** measure where a fault comes from before changing the art. And test at night: by day this can't be seen.
+
+**Still different:** the game's furnaces throw a brighter patch of light on the ground in front than ours does.

@@ -7,7 +7,7 @@ description: Turn a Blender model into Factorio 2.1 building pictures. Covers ca
 
 Use the `blender-basics` skill for running Blender. The rules and their sources are in `docs/sprite-rules.md`; this is how we carry them out.
 
-**State, 2026-12-30:** everything here has been tried on a plain test building and measured from its pictures. Nothing has been tried in the game yet.
+**State, 2026-12-30:** everything here has been tried on a plain test building and measured from its pictures. The mixing vat and the hot furnace also work in the game, with the Lua from `make_sheets.py` unchanged (`test-mod`).
 
 Working examples: `scripts/test_building.py` builds and renders (`--watch` shows it in a window), and `scripts/make_sheets.py` makes the sprites, sheet, Lua and checks.
 
@@ -126,6 +126,7 @@ Render the machine **cold**. Everything hot is a separate picture of light on bl
 | Ground light | Heat at 1, a pale ground, the machine cut out with `is_holdout` | `draw_as_light`, additive |
 
 - The three go in `working_visualisations`, with `fadeout = true, effect = "flicker"`, as in the game's steel furnace.
+- A machine that burns fuel also gets a white light from the game, which shows its whole body at night. Switch it off as the game's furnaces do: `light_flicker = { color = { 0, 0, 0 } }` in its `energy_source`. *(checked in the game)*
 - Something that heats up slowly, like a heating tower, uses `heat_picture` in its `heat_buffer` for the glow. *(not tried yet)*
 - Turn status lights off for these pictures. They aren't heat, and they're in the body already.
 - Fire loops if its pattern moves around a circle, not along a line.

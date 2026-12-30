@@ -108,6 +108,8 @@ Animate only the parts that move, as a small layer over a still base. That keeps
 | Heating tower | The same kind of fire, plus `heat_picture` in its heat buffer. `minimum_glow_temperature` is 50, the maximum temperature 1000 |
 | Heat pipe | A second set of pictures, `heat_glow_sprites`, one for each shape. It starts to glow at 350 of 1000 |
 
+A machine that burns fuel also gets a white flickering light unless its `energy_source` sets `light_flicker` to a black colour. All the game's furnaces and boilers that burn fuel do. Without it, our furnace kept 77% of its daylight brightness at night; with it 30%, the same as the game's. **[Measured]**
+
 Most buildings draw on the layer named `object`; the full list is `RenderLayer` in the documentation. **[Wube]** The entity's centre has to be near the middle of its collision box, or the drawing order goes wrong. **[Wube]** `EntityPrototype::collision_box`
 
 ## 10. Pipes

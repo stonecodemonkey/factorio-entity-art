@@ -4,3 +4,6 @@ out/
 drafts/
 __pycache__/
 *.blend1
+# The test tool: copied from github.com/stonecodemonkey/factorio-mod-workshop (kit/tools)
+test-mod/tools/
+test-mod/.modkit/

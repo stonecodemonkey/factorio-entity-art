@@ -7,7 +7,7 @@ description: Design and model a machine that looks like it belongs in Factorio. 
 
 How to get from a plain box to a worn Factorio machine. Use `blender-basics` for running Blender, and `factorio-sprites` for the camera, directions, sheets, the finishing step and the dirt edge.
 
-**State, 2026-12-30:** learned from three 3×3 buildings: a box-shaped one with a fan, a round mixing vat, and a hot furnace. The user judged the first one's wear "close" and saw nothing out of place, and asked for smoother copper and better connected corners on the vat. They are happy with the vat and the furnace; the vat's welds aren't judged yet. None has been seen in the game. Organic shapes haven't been tried.
+**State, 2026-12-30:** learned from three 3×3 buildings: a box-shaped one with a fan, a round mixing vat, and a hot furnace. The user judged the first one's wear "close" and saw nothing out of place, and asked for smoother copper and better connected corners on the vat. They are happy with the vat and the furnace and with the vat's welds. The vat and the furnace have been seen in the game, where their sizes and pipes fit. Organic shapes haven't been tried.
 
 The shared parts are in `scripts/kit.py` and the materials in `scripts/worn_materials.py`. The worked examples are `scripts/test_building.py` (box-shaped) and `scripts/mixing_vat.py` (round, and the one to copy from) and `scripts/hot_furnace.py` (hot). Pictures of each stage are in `docs/pictures`.
 

@@ -85,6 +85,15 @@ Never mirror or rotate a finished picture: its light would come from the wrong s
 - Cut the empty edges with **one** box that fits every frame, or the picture will jitter.
 - An image file can be up to 8192 pixels wide.
 
+## Trains and other large vehicles
+
+Plan the weight before the detail. Heavy pictures glitch in the game: our 17-tile wagon's full-size shadows popped in late, and half-size ones were smooth.
+
+- Start with plain blocks and a coarse set, and look at it at normal train speed (0.5 tiles a tick or more), not in slow motion.
+- Pack shadows at half the width and height, with `scale = 1` instead of `0.5`.
+- Add up the pixels (width x height x directions, all layers) and compare with the game's locomotive: about 180 million on flat track.
+- Spend detail on big shapes and colours that show at speed. Fine detail is lost.
+
 ## Position and Lua
 
 After cutting the empty edges, in pixels counted right and down:

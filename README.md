@@ -63,7 +63,7 @@ You don't have to write Python yourself. We work with an AI, [Claude Code](https
 ![Our machines in Factorio by day: the vat facing four ways, a cold furnace and a burning one](docs/pictures/11-in-game-day.png)
 
 - **Read:** [the walkthrough](docs/first-machines.md)
-- **Try it in the game:** the mod is in this repo, in `test-mod/entity-art-test`
+- **Try it in the game:** [download the mod](https://github.com/stonecodemonkey/factorio-entity-art/releases/tag/machines-1), about 1.5 MB. Both machines work
 
 ### 2. Trains
 
@@ -80,8 +80,8 @@ Each example has its own small mod for Factorio 2.1, and you can use them togeth
 
 | Example | Where to get it |
 |---|---|
-| Your first machines | In this repo: copy `test-mod/entity-art-test` into your mods folder. [Step by step](docs/first-machines.md#see-it-in-the-game) |
-| Trains | A [separate download](https://github.com/stonecodemonkey/factorio-entity-art/releases/tag/trains-1), because its pictures are too big for this repo. [Step by step](docs/trains.md#see-them-in-the-game) |
+| Your first machines | [Download](https://github.com/stonecodemonkey/factorio-entity-art/releases/tag/machines-1), 1.5 MB. [Step by step](docs/first-machines.md#see-it-in-the-game) |
+| Trains | [Download](https://github.com/stonecodemonkey/factorio-entity-art/releases/tag/trains-1), about 190 MB. [Step by step](docs/trains.md#see-them-in-the-game) |
 
 ## More
 

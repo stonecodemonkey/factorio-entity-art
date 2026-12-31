@@ -9,6 +9,7 @@ test-mod/tools/
 trains-mod/tools/
 test-mod/.modkit/
 trains-mod/.modkit/
+test-mod/dist/
 trains-mod/dist/
 # The wagons' pictures: 188 MB, too big for git. They will be a separate download
 trains-mod/entity-art-trains/graphics/wagon-*.png

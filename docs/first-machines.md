@@ -65,15 +65,15 @@ For the furnace, use `hot_furnace.py` and `--building hot-furnace`.
 
 ## See it in the game
 
-The folder `test-mod/entity-art-test` is a small mod with both machines, for Factorio 2.1. It's for looking at the art, not for a save you care about.
+Both machines are in a small mod for Factorio 2.1: [download it here](https://github.com/stonecodemonkey/factorio-entity-art/releases/tag/machines-1), 1.5 MB. It's for looking at the art, not for a save you care about.
 
 1. Close Factorio.
-2. Press **Windows + R**, enter `%APPDATA%\Factorio\mods`, and copy the `entity-art-test` folder into the folder that opens.
+2. Press **Windows + R**, enter `%APPDATA%\Factorio\mods`, and copy `entity-art-test_0.1.0.zip` into the folder that opens. Don't unpack it.
 3. Start Factorio, and start a new game.
 4. Craft a **Mixing vat (art test)** or a **Hot furnace (art test)** by hand, from 10 iron plates each.
 5. The vat needs power, water and coal. The furnace needs ore and coal, like a stone furnace.
 
-To test your own changes, run `make_sheets.py` for both buildings and then `python scripts\update_test_mod.py`, and copy the folder again. To remove the mod, delete its folder.
+To test your own changes, run `make_sheets.py` for both buildings and then `python scripts\update_test_mod.py`. That updates the mod's folder in this repo, `test-mod/entity-art-test`. Copy that folder into your mods folder in place of the zip. To remove the mod, delete the zip or the folder.
 
 ## The five things that matter most
 

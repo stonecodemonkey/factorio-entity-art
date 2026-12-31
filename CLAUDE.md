@@ -53,12 +53,12 @@ Factorio is often open because the user is playing. Never close it for them.
 
 ```
 entity-art/
-  README.md        the front page: what this is, and one short entry with one picture for each story
+  README.md        the front page: the Blender ideas and tools first, then one short entry with one picture for each story
   CLAUDE.md
-  docs/            first-machines.md (story 1), trains.md (story 2), status.md, journal.md, sprite-rules.md, blender-tools.md, wagons.md, heavy-haul.md
+  docs/            blender-basics.md and materials.md (the ideas, with pictures), first-machines.md (story 1), trains.md (story 2), status.md, journal.md, sprite-rules.md, blender-tools.md, wagons.md, heavy-haul.md
   docs/pictures/   our own renders of each stage, for the guide
   .claude/skills/  our Blender skills: blender-basics, factorio-sprites, mechanical-modelling
-  scripts/         kit.py (shared parts), worn_materials.py, test_building.py, mixing_vat.py, hot_furnace.py, wagons.py, heavy_haul.py (Blender), make_sheets.py, wagon_sprites.py, heavy_sprites.py, train_pictures.py and finish.py (plain Python)
+  scripts/         kit.py (shared parts), worn_materials.py, test_building.py, mixing_vat.py, hot_furnace.py, wagons.py, heavy_haul.py (Blender), make_sheets.py, wagon_sprites.py, heavy_sprites.py, train_pictures.py and finish.py (plain Python). For the two idea pages: blender_tour.py, material_tour.py (Blender), blender_pictures.py
   models/          .blend files our scripts make (not made yet)
   test-mod/        a mod that puts the vat and the furnace in the game
   trains-mod/      a mod for the three wagons. Its pictures aren't in git: they go out as a release on GitHub

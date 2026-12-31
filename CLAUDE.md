@@ -55,12 +55,12 @@ Factorio is often open because the user is playing. Never close it for them.
 entity-art/
   README.md        the guide for other modders
   CLAUDE.md
-  docs/            status.md, journal.md, sprite-rules.md, blender-tools.md, heavy-haul.md
+  docs/            status.md, journal.md, sprite-rules.md, blender-tools.md, wagons.md, heavy-haul.md
   docs/pictures/   our own renders of each stage, for the guide
   .claude/skills/  our Blender skills: blender-basics, factorio-sprites, mechanical-modelling
   scripts/         kit.py (shared parts), worn_materials.py, test_building.py, mixing_vat.py, hot_furnace.py, wagons.py, heavy_haul.py (Blender), make_sheets.py, wagon_sprites.py, heavy_sprites.py and finish.py (plain Python)
   models/          .blend files our scripts make (not made yet)
-  test-mod/        a mod that puts the vat and the furnace in the game
+  test-mod/        a mod that puts the vat and the furnace in the game (the wagons too, but those files aren't in git: see status.md)
   drafts/          private drafts (not in git)
   out/             renders and sprite sheets (not in git)
 ```

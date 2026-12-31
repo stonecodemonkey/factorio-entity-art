@@ -87,7 +87,7 @@ Never mirror or rotate a finished picture: its light would come from the wrong s
 
 ## Trains and other large vehicles
 
-Plan the weight before the detail. Heavy pictures glitch in the game: our 17-tile wagon's full-size shadows popped in late, and half-size ones were smooth.
+Plan the weight before the detail. Our 17-tile wagon's shadows popped in late or lost pieces in some launches; the cause is still open, so check shadows in the visible game, in more than one launch.
 
 - Start with plain blocks and a coarse set, and look at it at normal train speed (0.5 tiles a tick or more), not in slow motion.
 - Pack shadows at half the width and height, with `scale = 1` instead of `0.5`.

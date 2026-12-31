@@ -4,8 +4,8 @@ Run from the project folder, after heavy_haul.py with --frames for all three lay
 
     python scripts/heavy_sprites.py [--step 2]
 
---step 2 uses every second beam and shadow picture and every fourth of the half wagon: a coarse set
-for trying it in the game. Without it, the full set: 512, 512 and 256.
+The set for the game: 256 directions each of the beam, the shadow and the half wagon.
+--step 2 halves all three: a coarse set for a first try.
 Reads out/heavy-haul/frames/. Writes only into test-mod/entity-art-test (graphics and art).
 """
 import sys
@@ -25,7 +25,8 @@ GROUND = 0.20               # the rails lie this far below the points where the 
 ACROSS, DOWN = 4, 4
 STEP = int(sys.argv[sys.argv.index("--step") + 1]) if "--step" in sys.argv else 1
 SMALLER = {"shadow": 2}     # a soft dark shape: half the width and height saves graphics memory
-LAYERS = {"beam": STEP, "shadow": STEP, "half": STEP * 2}
+LAYERS = {"beam": STEP * 2, "shadow": STEP * 2,   # the game wants as many shadows as beams
+           "half": STEP * 2}
 
 
 def load(layer, frame):

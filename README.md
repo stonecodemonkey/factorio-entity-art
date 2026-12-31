@@ -157,6 +157,7 @@ The AI reads the instructions in [.claude/skills](.claude/skills), which are pla
 
 - [journal.md](docs/journal.md): everything we tried, in order, with the mistakes
 - [blender-tools.md](docs/blender-tools.md): other tools that let an AI use Blender, and why we didn't install any
+- [wagons.md](docs/wagons.md) and [heavy-haul.md](docs/heavy-haul.md): notes on three train wagons. Their scripts are here; their pictures are too big for this repo and aren't available yet
 - [status.md](docs/status.md): where the project stands
 
 Organic buildings, like those on Gleba, would be much harder to make this way. We haven't tried.

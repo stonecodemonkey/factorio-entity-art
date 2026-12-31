@@ -6,7 +6,7 @@ Run from the project folder, after heavy_haul.py with --frames for all three lay
 
 The set for the game: 256 directions each of the beam, the shadow and the half wagon.
 --step 2 halves all three: a coarse set for a first try.
-Reads out/heavy-haul/frames/. Writes only into test-mod/entity-art-test (graphics and art).
+Reads out/heavy-haul/frames/. Writes only into trains-mod/entity-art-trains (graphics and art).
 """
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -18,7 +18,7 @@ from finish import finish
 
 HOME = Path(__file__).resolve().parent.parent
 FRAMES = HOME / "out" / "heavy-haul" / "frames"
-MOD = HOME / "test-mod" / "entity-art-test"
+MOD = HOME / "trains-mod" / "entity-art-trains"
 PX, FULL = 64, 512
 SHADOW_RIGHT = 1.25         # as in heavy_haul.py
 GROUND = 0.20               # the rails lie this far below the points where the game puts a wagon
@@ -72,7 +72,7 @@ def pack(layer):
 
     dx = ((x0 + x1) / 2 - canvas / 2) / PX + (SHADOW_RIGHT if layer == "shadow" else 0)
     dy = ((y0 + y1) / 2 - canvas / 2) / PX + GROUND
-    files = "".join(f'      "__entity-art-test__/graphics/{n}",\n' for n in names)
+    files = "".join(f'      "__entity-art-trains__/graphics/{n}",\n' for n in names)
     lua = (f"    direction_count = {len(pictures)},\n"
            + ("    draw_as_shadow = true,\n" if layer == "shadow" else "")
            + ("    allow_low_quality_rotation = true,\n" if layer != "half" else "")

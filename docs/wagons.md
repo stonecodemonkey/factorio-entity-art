@@ -6,7 +6,7 @@ Made on 2026-12-30. The turbine burns rocket fuel and powers the roboport, which
 
 1. `scripts/wagons.py` builds and renders them in Blender. With `--frames` it renders every direction, with the wheels as separate pictures.
 2. `scripts/wagon_sheets.py` puts stills together for a look: `out/wagons/coupled.png`.
-3. `scripts/wagon_sprites.py` packs the frames for the test mod: 1,024 pictures, about 80 MB.
+3. `scripts/wagon_sprites.py` packs the frames for `trains-mod`: 1,024 pictures, about 80 MB.
 
 Rendering took about 26 minutes. Give the graphics card one job of 32 frames at a time.
 
@@ -22,4 +22,3 @@ Rendering took about 26 minutes. Give the graphics card one job of 32 frames at 
 ## Left to do
 
 - No pictures for ramps (elevated rails).
-- A chapter in the guide, with pictures that don't show the game's art.

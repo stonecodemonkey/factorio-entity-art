@@ -4,7 +4,7 @@ Run from the project folder, after wagons.py with --frames for all three (needs 
 
     python scripts/wagon_sprites.py
 
-Reads out/wagons/frames/. Writes only into test-mod/entity-art-test (graphics and art).
+Reads out/wagons/frames/. Writes only into trains-mod/entity-art-trains (graphics and art).
 Each sheet holds 32 pictures, 4 across and 8 down, as the game's own wagon sheets do.
 """
 import math
@@ -18,7 +18,7 @@ from finish import finish
 
 HOME = Path(__file__).resolve().parent.parent
 FRAMES = HOME / "out" / "wagons" / "frames"
-MOD = HOME / "test-mod" / "entity-art-test"
+MOD = HOME / "trains-mod" / "entity-art-trains"
 CANVAS, PX = 640, 64
 ACROSS, DOWN = 4, 8
 # Moves the pictures, in tiles (x, y). The game's own wheels hang 0.2 below the point where the
@@ -99,7 +99,7 @@ def pack(job):
         square.save(MOD / "graphics" / f"wagon-{name}-icon.png")
 
     dx, dy = MOVE["wheels" if name == "wheels" else layer]
-    files = "".join(f'      "__entity-art-test__/graphics/{stem}-{f + 1}.png",\n' for f in range(count // per_file))
+    files = "".join(f'      "__entity-art-trains__/graphics/{stem}-{f + 1}.png",\n' for f in range(count // per_file))
     lua = (f"    direction_count = {count},\n"
            + ("    back_equals_front = true,\n" if turn == 180 else "")
            + ("    draw_as_shadow = true,\n" if layer == "shadow" else "")

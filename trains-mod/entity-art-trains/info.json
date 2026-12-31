@@ -1,0 +1,10 @@
+{
+  "name": "entity-art-trains",
+  "version": "0.1.0",
+  "title": "Entity art: trains",
+  "author": "stonecodemonkey",
+  "homepage": "https://github.com/stonecodemonkey/factorio-entity-art",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1"],
+  "description": "Three train wagons with art made by Blender scripts: a roboport, a gas turbine and a heavy-haul diesel generator. They roll, and nothing more. For testing the art, not for playing."
+}

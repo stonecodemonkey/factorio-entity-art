@@ -6,7 +6,10 @@ __pycache__/
 *.blend1
 # The test tool: copied from github.com/stonecodemonkey/factorio-mod-workshop (kit/tools)
 test-mod/tools/
+trains-mod/tools/
 test-mod/.modkit/
+trains-mod/.modkit/
+trains-mod/dist/
 # The wagons' pictures: 188 MB, too big for git. They will be a separate download
-test-mod/entity-art-test/graphics/wagon-*.png
-test-mod/entity-art-test/graphics/heavy-haul-*.png
+trains-mod/entity-art-trains/graphics/wagon-*.png
+trains-mod/entity-art-trains/graphics/heavy-haul-*.png

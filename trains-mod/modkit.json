@@ -1,0 +1,9 @@
+{
+  "mod": "entity-art-trains",
+  "official_mods": [
+    ["base", "elevated-rails", "quality", "recycler", "space-age"],
+    ["base"]
+  ],
+  "leave_out": [],
+  "stub": []
+}

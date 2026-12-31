@@ -16,11 +16,11 @@ Options for our scripts, from `blender --help`: `--background --factory-startup 
 - The newest look is `--look outline`: the detailed one on an uneven deck with feet. `make_sheets.py outline --finish --dirt` adds the speckled dirt edge. Results are in `out/test-building-outline-finished`. The user saw it and moved on to the third skill, without comments on it.
 - **Second building: a round mixing vat**, `scripts/mixing_vat.py`, with a stirrer and two pipes. Shared parts are now in `scripts/kit.py`. Results are in `out/mixing-vat-finished`, and all 32 measurements pass. The user asked for smoother copper and better connected corners, then for welds and a patch plate; all are done, and the user likes the welds (`docs/pictures/9-vat-welds.png`). The test building's pictures still have the older copper.
 - **Hot test piece: a furnace**, `scripts/hot_furnace.py`, with glow, fire and ground light as separate layers. Results are in `out/hot-furnace-finished`: `preview.png` and `preview-fire.gif`. It works in the game, and is as dark as the game's own furnaces at night. Its light on the ground is weaker than theirs.
-- **Two train wagons are finished and approved: don't alter them.** A mobile roboport and the gas turbine that powers it. How they are made and what we learned: [wagons.md](wagons.md). See them with `python tools/modkit.py look train` in `test-mod`.
-- **The heavy-haul diesel wagon** is rendered in full and runs in the test mod: 17 tiles long, an alternative to the turbine and not instead of it. See it with `look heavy`. Everything about it: [heavy-haul.md](heavy-haul.md).
-- **What isn't in git:** the pictures of all three wagons (188 MB) and the test mod files that need them (`art/wagons.lua`, `art/heavy-haul.lua`, `loop.lua`, the changes to `data.lua` and `locale.cfg`, and their tests and scenes). They are only on the user's computer. The plan is one zip with everything, as a release on GitHub. The committed test mod has the vat and the furnace.
-- **The test mod** is in `test-mod`. In that folder, `python tools/modkit.py test` runs the hidden checks (21 pass with the wagons), and `look factory` opens Factorio on the scene; `look photo` takes pictures for the guide, with none of the game's art in view (the user's wish, 2026-12-30). `tools` is a copy of the user's mod kit and isn't in git. The game's pictures are in `C:\My\factorio\game-reference\in-game-1` and `in-game-2`.
-- **The guide for other modders is [README.md](../README.md)**, with pictures in `docs/pictures`. The repo is public: https://github.com/stonecodemonkey/factorio-entity-art
+- **Two train wagons are finished and approved: don't alter them.** A mobile roboport and the gas turbine that powers it. How they are made and what we learned: [wagons.md](wagons.md). See them with `python tools/modkit.py look train` in `trains-mod`.
+- **The heavy-haul diesel wagon** is rendered in full and runs in `trains-mod`: 17 tiles long, an alternative to the turbine and not instead of it. See it with `look heavy`. Everything about it: [heavy-haul.md](heavy-haul.md).
+- **The wagons have their own mod** in `trains-mod`, with the same kit as `test-mod`: 10 hidden checks pass. Its pictures (188 MB) are only on the user's computer, not in git. They go out as the zip that `python tools/modkit.py package` makes in `trains-mod/dist`.
+- **The test mod** is in `test-mod`. In that folder, `python tools/modkit.py test` runs the hidden checks (11 pass), and `look factory` opens Factorio on the scene; `look photo` takes pictures for the guide, with none of the game's art in view (the user's wish, 2026-12-30). `tools` is a copy of the user's mod kit and isn't in git. The game's pictures are in `C:\My\factorio\game-reference\in-game-1` and `in-game-2`.
+- **[README.md](../README.md) is a front page of stories** (the user's idea, 2026-12-31): what this is, then for each story a short text, one picture and links. A new idea is a new page and a new entry. The guide for story 1 is [first-machines.md](first-machines.md). Links to `docs/pictures` and to the front page's "See it in the game" are in use elsewhere: don't move or rename those. Each story gets its own mod, and big ones their own release on GitHub, named after the story (`trains-1`). The repo is public: https://github.com/stonecodemonkey/factorio-entity-art
 - The rules for building pictures are written down: [sprite-rules.md](sprite-rules.md).
 - Skills and MCP servers for Blender were looked at: [blender-tools.md](blender-tools.md).
 
@@ -40,11 +40,11 @@ Options for our scripts, from `blender --help`: `--background --factory-startup 
 
 1. Possible small improvements: a brighter patch of light in front of the furnace, and the test building's older copper.
 2. Have someone else follow the guide, and fix what stops them.
-3. **Trains in the guide:** a chapter with about 12 small pictures, one for each thing we learned, wrong turns included. All three wagons are in it. Our own renders only, none of the game's art. Choose the pictures with the user. The early versions are in `out/wagons` and `out/heavy-haul/v1` to `v4`: don't delete them.
-4. **The zip:** all three wagons in the test mod, about 190 MB. Test it, then publish it as a release, together with the user's challenge to build a real mod from the art.
-5. Clearing old test pictures from the disk, after the chapter's pictures are chosen.
+3. **The train story is written:** [trains.md](trains.md), with 11 pictures and an animation made by `scripts/train_pictures.py`. All of it is our own art. Published on 2026-12-31. The pages tell our story and experience: no questions or requests to the community in them (the user, 2026-12-31).
+4. **The wagon mod is published** as the release `trains-1` (2026-12-31). If the wagons change, make a new zip and a new release, `trains-2`, and change the links in the front page and the train story. The user's challenge to build a real mod from the art belongs in a post, not on these pages.
+5. Clearing old test pictures from the disk. `scripts/train_pictures.py` reads `out/wagons` and `out/heavy-haul`, so keep those.
 
-**So a new session begins with the train chapter (3), and by asking whether anyone has tried the guide, then (2).**
+**So a new session begins by asking whether anyone has tried the guide, then (2).**
 
 ## How to tell the test building is right
 
